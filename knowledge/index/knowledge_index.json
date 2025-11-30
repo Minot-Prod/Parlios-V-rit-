@@ -1,0 +1,40 @@
+﻿{
+  "version": "2025-11-28",
+  "canon": {
+    "parlios": [
+      "KB_Parlios.md"
+    ],
+    "sync_hub": [
+      "KB_SyncHub.md"
+    ],
+    "cognitive_core": [
+      "KB_CognitiveCore.md"
+    ],
+    "gold_engine": [
+      "KB_GoldEngine.md"
+    ],
+    "stack": [
+      "KB_Stack.md"
+    ],
+    "orchestration": [
+      "KB_Orchestration.md"
+    ],
+    "ops": [
+      "KB_Ops_Base44.md"
+    ],
+    "ux": [
+      "KB_UX_Patterns.md"
+    ],
+    "pipelines": [
+      "KB_Pipelines.md"
+    ]
+  },
+  "archive": [
+    "SUPERSEDED.md"
+  ],
+  "loading_policy": {
+    "default_scope": "canon",
+    "prod_requires_base44": true,
+    "lab_allows_shortcuts": true
+  }
+}
